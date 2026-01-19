@@ -1,4 +1,17 @@
 /* Based on https://github.com/tsconfig/bases/blob/501da2bcd640cf95c95805783e1012b992338f28/bases/node22.json */
+// {
+//   "compilerOptions": {
+//     "lib": ["es2023"],
+//     "module": "node16",
+//     "target": "es2022",
+//     "strict": true,
+//     "esModuleInterop": true,
+//     "skipLibCheck": true,
+//     "moduleResolution": "node16",
+//     "outDir": "dist"
+//   }
+// }
+
 {
   "compilerOptions": {
     "lib": ["es2023"],
@@ -8,6 +21,9 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "moduleResolution": "node16",
-    "outDir": "dist"
-  }
+    "outDir": "dist",
+    "types": ["node", "hardhat"] // 添加对 Hardhat 和 Node 的类型支持
+  },
+  "include": ["./scripts", "./test", "./typechain-types"],
+  "exclude": ["node_modules"]
 }
